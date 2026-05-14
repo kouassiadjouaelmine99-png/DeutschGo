@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeutschGo - Apprendre l'allemand</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+        <div class="logo">
+            <span>🇩🇪</span>
+            <h1>DeutschGo</h1>
+        </div>
+
+        <button class="start-btn">
+            Commencer
+        </button>
+    </header>
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+            <h2>
+                Apprenez l’allemand
+                <span>facilement</span>
+            </h2>
+
+            <p>
+                Des leçons courtes, des quiz interactifs et une progression motivante pour apprendre l’allemand pas à pas.
+            </p>
+
+            <button class="main-btn">
+                Commencer maintenant
+            </button>
+        </div>
+
+        <div class="hero-card">
+            <div class="card">
+                <h3>Niveau actuel</h3>
+                <p>Débutant A1</p>
+
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+
+                <span id="progress-text">0% complété</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- =========================
+         LESSON SECTION
+    ========================== -->
+
+    <section class="lessons">
+
+        <div class="section-title">
+            <h2>Leçons</h2>
+            <p>Commencez votre apprentissage progressivement</p>
+        </div>
+
+        <div class="lesson-container" id="lesson-container">
+
+            <!-- Lesson Card -->
+            <div class="lesson-card active">
+
+                <div class="lesson-number">
+                    1
+                </div>
+
+                <h3>Les salutations</h3>
+
+                <div class="lesson-content">
+                    <p><strong>Hallo</strong> → Bonjour</p>
+                    <p><strong>Danke</strong> → Merci</p>
+                    <p><strong>Tschüss</strong> → Au revoir</p>
+                </div>
+
+                <button class="lesson-btn">
+                    Commencer
+                </button>
+
+            </div>
+
+            <!-- Lesson Card -->
+            <div class="lesson-card">
+
+                <div class="lesson-number">
+                    2
+                </div>
+
+                <h3>Se présenter</h3>
+
+                <div class="lesson-content">
+                    <p><strong>Ich heiße...</strong></p>
+                    <p>Je m'appelle...</p>
+                </div>
+
+                <button class="lesson-btn locked">
+                    Verrouillé
+                </button>
+
+            </div>
+
+            <!-- Lesson Card -->
+            <div class="lesson-card">
+
+                <div class="lesson-number">
+                    3
+                </div>
+
+                <h3>Les nombres</h3>
+
+                <div class="lesson-content">
+                    <p><strong>Eins</strong> → Un</p>
+                    <p><strong>Zwei</strong> → Deux</p>
+                </div>
+
+                <button class="lesson-btn locked">
+                    Verrouillé
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         QUIZ SECTION
+    ========================== -->
+
+    <section class="quiz-section">
+
+        <div class="quiz-card">
+
+            <h2>Quiz rapide</h2>
+
+            <p class="question">
+                Comment dit-on "Bonjour" en allemand ?
+            </p>
+
+            <div class="answers">
+
+                <button class="answer-btn" data-correct="true">
+                    Hallo
+                </button>
+
+                <button class="answer-btn">
+                    Danke
+                </button>
+
+                <button class="answer-btn">
+                    Bitte
+                </button>
+
+            </div>
+
+            <p id="quiz-result"></p>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+        <p>
+            © 2026 DeutschGo - Apprendre l’allemand simplement.
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
